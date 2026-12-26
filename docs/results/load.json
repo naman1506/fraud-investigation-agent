@@ -1,0 +1,42 @@
+{
+  "completed": 20,
+  "concurrency": 6,
+  "provider": "fake",
+  "seconds": 7.843999999999937,
+  "completed_per_second": 2.5497195308516267,
+  "operations": {
+    "http": {
+      "requests": 131,
+      "server_errors": 0,
+      "rate_limited": 0,
+      "uptime_seconds": 36,
+      "p95_ms": 406.0,
+      "window": 131
+    },
+    "queue": {
+      "queued": 0,
+      "in_progress": 0,
+      "failed": 0,
+      "expired_leases": 0,
+      "recovered_attempts": 0,
+      "oldest_queued_seconds": 0,
+      "tool_calls": 122
+    },
+    "local_workers": 2
+  },
+  "accept_ms": {
+    "median": 172.00000000002547,
+    "p95": 2218.9999999999372,
+    "maximum": 2280.999999999949
+  },
+  "analyst_gate_ms": {
+    "median": 1210.5000000000246,
+    "p95": 4608.999999999924,
+    "maximum": 4905.999999999949
+  },
+  "review_and_read_ms": {
+    "median": 281.4999999999941,
+    "p95": 735.0000000000136,
+    "maximum": 907.0000000000391
+  }
+}

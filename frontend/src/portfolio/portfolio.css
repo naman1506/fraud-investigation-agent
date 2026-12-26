@@ -1,0 +1,57 @@
+.portfolio,
+.demoButtons,
+.demoButtons a,
+.demoButtons button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.portfolio {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 18px;
+  background: #eef0ff;
+  color: #323aa0;
+  border: 1px solid #d8dcff;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.portfolio p {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: #495878;
+}
+.demoButtons {
+  flex-wrap: wrap;
+}
+.demoButtons button,
+.demoButtons a {
+  border-radius: 8px;
+  border: 1px solid #c4c9f4;
+  padding: 8px 11px;
+  background: white;
+  font-size: 13px;
+  color: #383c9b;
+  font-weight: 600;
+  min-height: 36px;
+}
+.demoButtons a {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+.demoButtons button:hover,
+.demoButtons a:hover {
+  filter: brightness(0.96);
+}
+@media (max-width: 520px) {
+  .portfolio {
+    padding: 12px;
+  }
+  .demoButtons button,
+  .demoButtons a {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+}

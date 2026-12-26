@@ -1,0 +1,1 @@
+These original policies govern only the simulated ledger. Only .md files are indexed. Each policy file name is its stable reference ID. Rebuild the FAISS index after modifying policy text, then restart the server.

@@ -1,0 +1,95 @@
+{
+  "systems": {
+    "rules": {
+      "precision": 0.23809523809523808,
+      "recall": 0.23178807947019867,
+      "f1": 0.2348993288590604,
+      "fpr": 0.025753046677397102,
+      "pr_auc": 0.11657327608138296,
+      "tn": 4237,
+      "fp": 112,
+      "fn": 116,
+      "tp": 35,
+      "mean_ms": 0.005741222222064203,
+      "median_ms": 0.00529999999798747,
+      "threshold": 0.3333333333333333
+    },
+    "ml": {
+      "precision": 0.27413127413127414,
+      "recall": 0.47019867549668876,
+      "f1": 0.3463414634146341,
+      "fpr": 0.04322832835134514,
+      "pr_auc": 0.2696326671279445,
+      "tn": 4161,
+      "fp": 188,
+      "fn": 80,
+      "tp": 71,
+      "mean_ms": 26.52884760000046,
+      "median_ms": 24.10825000001182,
+      "threshold": 0.10591169527766953
+    },
+    "hybrid": {
+      "precision": 0.2664233576642336,
+      "recall": 0.48344370860927155,
+      "f1": 0.34352941176470586,
+      "fpr": 0.0462175212692573,
+      "pr_auc": 0.2674169102593788,
+      "tn": 4148,
+      "fp": 201,
+      "fn": 78,
+      "tp": 73,
+      "mean_ms": 48.66044762222232,
+      "median_ms": 43.11115000001564,
+      "threshold": 0.10591169527766953
+    }
+  },
+  "quality": {
+    "calls": 2.552,
+    "tools": {
+      "velocity": 510,
+      "customer": 4500,
+      "policy": 4500,
+      "similar": 981,
+      "device": 645,
+      "merchant": 348
+    },
+    "failure": 0.0,
+    "validity": 1.0,
+    "completion": 1.0,
+    "input_price": 0.3,
+    "output_price": 2.5,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "known": true,
+    "cost": 0.0
+  },
+  "paired_f1": {
+    "delta": -0.00281205164992826,
+    "low": -0.013890260141361369,
+    "high": 0.011197522470498126,
+    "draws": 2000,
+    "added_alerts": 15,
+    "removed_alerts": 0
+  },
+  "dataset_sha256": "ac399b82890f250961657882319ab6fb25b74dd1c6cf5a0ce4ce75fcef7c0db4",
+  "full_holdout": true,
+  "cohort": {
+    "holdout_size": 4500,
+    "positives": 151,
+    "first": "2025-02-18 16:41:15",
+    "last": "2025-02-27 05:47:36",
+    "first_id": "TX0025501",
+    "last_id": "TX0030000",
+    "review_gates": 4500,
+    "retries": 0,
+    "citations": 11484
+  },
+  "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_tools": 6,
+  "provider": "fake",
+  "version": "xgb-1-ac399b8289",
+  "seed": 42,
+  "size": 4500,
+  "run": "7b4a1c86cd434f69b9159abebe4f9abe",
+  "model": "offline"
+}
