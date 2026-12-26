@@ -1,7 +1,7 @@
 argon2-cffi>=25.1,<27
 fastapi>=0.120,<0.137
 uvicorn[standard]>=0.34,<0.50
-pydantic>=2.11,<3
+pydantic>=2.14.4,<3
 pydantic-settings>=2.9,<3
 sqlalchemy>=2.0.40,<2.1
 alembic>=1.15,<2
